@@ -1,0 +1,13 @@
+[package]
+name = "gaaius-ai-zkvm"
+version = "0.1.0"
+edition = "2021"
+authors = ["GAAIUS MEGACHAIN Contributors"]
+description = "GAAIUS MEGACHAIN ZKVM: Modular, open-source, enterprise-grade zero-knowledge virtual machine."
+license = "Apache-2.0"
+
+[lib]
+name = "gaaius_ai_zkvm"
+path = "src/lib.rs"
+
+[dependencies]
